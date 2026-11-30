@@ -1,12 +1,12 @@
 # 🕹️ RetroArcade
 
-> **3D arcade development:** The `arcade-3d` branch contains a playable prototype at [`arcade/`](arcade/). Its 11 cabinet games are still being expanded to the approved full designs. See [`ARCADE_3D_HANDOFF.md`](ARCADE_3D_HANDOFF.md) for test evidence and remaining work. The production casino on `main` is unchanged.
+> **This repo is the public development preview of RetroArcade 3D**, a walkable 3D arcade built on the `arcade-3d` branch of [RetroArcade](https://github.com/DaCameraGirl/RetroArcade). Play the preview at **https://dacameragirl.github.io/RetroArcade-3D-Preview/arcade/**. As of 2026-11-30 it has 29 cabinets, including a Sports Pavilion and a Casino Lounge with play-credit stations. Work in progress: see [`ARCADE_3D_HANDOFF.md`](ARCADE_3D_HANDOFF.md) for what is verified and what remains. The section below describes the 2D casino floor, which is also included here.
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-64.6%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/CSS-30.5%25-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-4.9%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 **Retro casino arcade floor with honest playable rooms and cabinet/table rebuilds in progress**
 
@@ -30,7 +30,8 @@ Klondike, Tri-Peaks, FreeCell, and Pyramid use card-table rules inside the full-
 
 ## 🚀 Play Now
 
-**Live demo:** https://dacameragirl.github.io/RetroArcade/
+**Live 2D casino:** https://dacameragirl.github.io/RetroArcade/  
+**Live 3D preview:** https://dacameragirl.github.io/RetroArcade-3D-Preview/arcade/
 
 Or clone and open locally:
 ```bash
@@ -50,6 +51,12 @@ cd RetroArcade
 - **HTML** – Clean, semantic markup
 
 No build step. GitHub Pages loads Phaser from a pinned CDN script, then each dedicated game module owns its own scene. The shell Back button returns to the main arcade floor, and Pause now toggles the shell timer, pause overlay, and supported mounted game timers.
+
+---
+
+## License
+
+This repository has no LICENSE file of its own, so no license is granted for its code. Bundled third-party code keeps its own license, for example `arcade/vendor/three/LICENSE`. Source and license records for the 3D models and textures are in `arcade/assets/models/models.json` and `arcade/assets/textures/textures.json`.
 
 ---
 
